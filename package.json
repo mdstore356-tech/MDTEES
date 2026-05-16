@@ -1,0 +1,15 @@
+{
+  "name": "mdtees",
+  "version": "1.0.0",
+  "description": "MD Store - Wear Your Vibe",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML build - no build step required'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
